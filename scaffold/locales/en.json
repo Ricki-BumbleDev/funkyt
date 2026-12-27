@@ -1,0 +1,7 @@
+{
+  "home.title": "Hello",
+  "home.text": "This page is made with <strong>funkyt</strong>.",
+  "home.clicks": "{count, plural, one {Clicked # time} other {Clicked # times}}",
+  "notFound.title": "Not found",
+  "notFound.back": "Back home"
+}

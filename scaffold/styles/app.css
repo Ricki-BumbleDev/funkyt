@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+
+:root {
+  --funkyt-progress: var(--color-stone-900);
+}

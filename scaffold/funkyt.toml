@@ -1,0 +1,12 @@
+funkyt = "0.1"
+name = "My site"
+origin = "https://example.com"
+
+[[locales]]
+code = "en"
+name = "English"
+
+[tags]
+strong = "strong"
+
+[llms]

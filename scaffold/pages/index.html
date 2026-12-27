@@ -1,0 +1,14 @@
+---
+order: 0
+---
+{% extends "layout.html" %}
+{% block title %}{{ t("home.title") }}{% endblock %}
+{% block main %}
+  <h1 class="text-5xl font-bold tracking-tight">{{ t("home.title") }}</h1>
+  <p class="mt-6 text-lg text-stone-600">{{ t_html("home.text") }}</p>
+  <click-counter class="mt-10 block">
+    <button type="button" class="rounded-full bg-stone-900 px-5 py-2.5 text-sm font-semibold text-white">
+      {{ t("home.clicks", count=0) }}
+    </button>
+  </click-counter>
+{% endblock %}
